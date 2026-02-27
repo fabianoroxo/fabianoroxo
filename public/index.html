@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tipster Virtual Pro</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🔥 Tipster Virtual Pro</h1>
+    <p>Inteligência estatística com rastreamento global em tempo real.</p>
+    <span id="online-badge" class="badge warn">Verificando internet...</span>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Configuração da partida</h2>
+      <form id="trace-form">
+        <div class="grid">
+          <label>Confronto (Mandante)
+            <input required name="homeTeam" placeholder="Ex.: Flamengo" />
+          </label>
+          <label>Confronto (Visitante)
+            <input required name="awayTeam" placeholder="Ex.: Palmeiras" />
+          </label>
+          <label>Campeonato
+            <input required name="competition" placeholder="Ex.: Brasileirão Série A" />
+          </label>
+          <label>País
+            <input required name="country" placeholder="Ex.: Brasil" />
+          </label>
+          <label>Data
+            <input required type="date" name="date" />
+          </label>
+          <label>Horário (UTC)
+            <input required type="time" name="time" />
+          </label>
+          <label>Fase/Rodada (opcional)
+            <input name="round" placeholder="Ex.: Rodada 29" />
+          </label>
+          <label>Link FootyStats (opcional)
+            <input name="footyStatsLink" placeholder="https://footystats.org/..." />
+          </label>
+        </div>
+        <label>Contexto e motivação
+          <select multiple name="context" id="context-select">
+            <option>Disputa por título</option>
+            <option>Zona de rebaixamento</option>
+            <option>Briga por classificação continental</option>
+            <option>Jogo decisivo</option>
+            <option>Clássico</option>
+            <option>Rotação provável</option>
+            <option>Pós-eliminação</option>
+            <option>Pressão externa</option>
+          </select>
+        </label>
+        <button type="submit" class="btn-primary">Atualizar Rastreamento Web (Modo Turbo)</button>
+      </form>
+    </section>
+
+    <section class="card" id="seal-box"></section>
+    <section class="card" id="sources-box"><h2>Fontes rastreadas</h2></section>
+    <section class="card" id="table-box"><h2>Posição na tabela</h2></section>
+    <section class="card" id="tips-box"><h2>🏆 3 principais palpites</h2></section>
+    <section class="card" id="markets-box"><h2>Mercados derivados da matriz</h2></section>
+    <section class="card" id="dashboard-box"><h2>📊 Dashboard de performance</h2></section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
